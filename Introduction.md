@@ -62,7 +62,7 @@ export class VueComponent implements OnInit { /**/ }
 只有在本地打包确认无误之后，我们才能push到Github上，让CI为我们打包。选择这么做的原因是方便，如果不在本地打包，而是每次都让Github为我们打包，然后我们看效果的话，我们将会有很多无效的git commit。如果不覆盖这些commit，会显得我们的history凌乱，而要覆盖这些commit的话，又比较麻烦。所以还不如在本地打包。<br/>
 打包的命令也封装好了，就是：<br>
 ```shell
-npm run build
+npm run dev
 ```
 无论是本地打包，还是生产环境的打包。我们都采用"微应用都放在在一个特殊名称的文件夹下"这种方法。用这种方法打包后的目录树如下：
 ```
