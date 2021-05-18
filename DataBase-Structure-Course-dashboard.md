@@ -2,6 +2,7 @@
 name-string-学生名字  
 grade-int-年级  
 sId-string-学号
+
 课程信息的数据格式：  
 className-string-课程的名字  
 classId-string-课头号  
